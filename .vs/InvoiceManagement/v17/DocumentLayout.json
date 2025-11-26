@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|c:\\users\\bluebelt\\source\\repos\\invoicemanagement\\presentation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|solutionrelative:presentation\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|c:\\users\\bluebelt\\source\\repos\\invoicemanagement\\models\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|solutionrelative:models\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|c:\\users\\bluebelt\\source\\repos\\invoicemanagement\\presentation\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|solutionrelative:presentation\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|c:\\users\\bluebelt\\source\\repos\\invoicemanagement\\presentation\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|solutionrelative:presentation\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|c:\\users\\bluebelt\\source\\repos\\invoicemanagement\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|c:\\users\\bluebelt\\source\\repos\\invoicemanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4935F8C-DA91-405A-8017-E1B99F786BCB}|InvoiceManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 268,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:15:38.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Models\\CustomerViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\CustomerViewModel.cs",
+              "ToolTip": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Models\\CustomerViewModel.cs",
+              "RelativeToolTip": "Models\\CustomerViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T01:14:22.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Presentation\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Presentation\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Presentation\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "Presentation\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAD4vz8AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-20T00:40:56.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Presentation\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Presentation\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T00:51:05.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Presentation\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Presentation\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAtwBwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T00:50:55.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\bluebelt\\source\\repos\\InvoiceManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T00:49:47.805Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

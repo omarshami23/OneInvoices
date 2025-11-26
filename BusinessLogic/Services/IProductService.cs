@@ -1,0 +1,14 @@
+using InvoiceManagement.Domain.Entities;
+using InvoiceManagement.Models;
+namespace InvoiceManagement.Models
+{
+    public interface IProductService
+    {
+        Task<IEnumerable<Product>> GetAllProducts();
+        Task<Product> GetProductById(int id);
+        Task AddProduct(Product product);
+        Task UpdateProduct(Product product);
+        Task DeleteProduct(int id);
+    }
+    
+}
