@@ -237,3 +237,4 @@ C:\Users\bluebelt\source\repos\InvoiceManagement\obj\Debug\net9.0\compressed\756
 C:\Users\bluebelt\source\repos\InvoiceManagement\obj\Debug\net9.0\compressed\oh00pm1q4r-5ipweew5fc.gz
 C:\Users\bluebelt\source\repos\InvoiceManagement\obj\Debug\net9.0\compressed\mku6z08cw3-3r8b2a0bt1.gz
 C:\Users\bluebelt\source\repos\InvoiceManagement\obj\Debug\net9.0\compressed\07h7yn7sxn-3jdejnmkp3.gz
+C:\Users\bluebelt\source\repos\InvoiceManagement\obj\Debug\net9.0\InvoiceManagement.sourcelink.json
